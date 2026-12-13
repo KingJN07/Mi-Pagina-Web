@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hogares Premium - Contacto</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <div class="logo">HOGARES PREMIUM</div>
+        <nav>
+            <a href="index.html">Inicio</a>
+            <a href="nosotros.html">Nosotros</a>
+            <a href="propiedades.html">Propiedades</a>
+            <a href="contacto.html" class="activo">Contacto</a>
+        </nav>
+    </header>
+
+    <section id="contacto" class="contacto seccion-pagina">
+        <h2>Contacto</h2>
+        <p class="subtitulo-seccion">
+            Déjanos tus datos y la propiedad que te interesa para brindarte atención personalizada.
+        </p>
+        <form
+            id="form-contacto"
+            name="contacto"
+            class="formulario"
+            method="POST"
+            data-netlify="true">
+
+            <input type="hidden" name="form-name" value="contacto">
+            <input type="text" name="nombre" placeholder="Tu nombre" required>
+            <input type="email" name="correo" placeholder="Tu correo" required>
+            <textarea id="mensaje" name="mensaje" rows="4" placeholder="Mensaje" required></textarea>
+
+            <button type="submit" class="btn-enviar">Enviar</button>
+        </form>
+    </section>
+
+    <footer>
+        <p>© King JNeiser 07. Todos los derechos reservados.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

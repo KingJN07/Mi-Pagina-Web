@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hogares Premium - Propiedades</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <div class="logo">HOGARES PREMIUM</div>
+        <nav>
+            <a href="index.html">Inicio</a>
+            <a href="nosotros.html">Nosotros</a>
+            <a href="propiedades.html" class="activo">Propiedades</a>
+            <a href="contacto.html">Contacto</a>
+        </nav>
+    </header>
+
+    <section id="propiedades" class="galeria seccion-pagina">
+        <h2>PROPIEDADES DESTACADAS</h2>
+        <div class="tarjetas">
+            <div class="card">
+                <img src="img/propiedad1.jpeg" alt="Villa Moderna">
+                <div class="card-info">
+                    <h3>Villa Moderna</h3>
+                    <p class="precio">S/.350.000</p>
+                    <p class="desc">Arquitectura vanguardista con terrazas panorámicas y jardín privado.</p>
+                    <button type="button" class="btn-detalles" onclick="abrirModal(1)">Ver detalles</button>
+                </div>
+            </div>
+            <div class="card">
+                <img src="img/propiedad2.jpeg" alt="Villa de Lujo">
+                <div class="card-info">
+                    <h3>Villa de Lujo</h3>
+                    <p class="precio">S/.750.000</p>
+                    <p class="desc">Residencia exclusiva de estilo mediterráneo con piscina iluminada y amplios jardines.</p>
+                    <button type="button" class="btn-detalles" onclick="abrirModal(2)">Ver detalles</button>
+                </div>
+            </div>
+            <div class="card">
+                <img src="img/propiedad3.jpeg" alt="Apartamento de lujo">
+                <div class="card-info">
+                    <h3>Apartamento de lujo</h3>
+                    <p class="precio">S/.400.000</p>
+                    <p class="desc">Acabados de alta gama, amplios ventanales y terraza exterior iluminada.</p>
+                    <button type="button" class="btn-detalles" onclick="abrirModal(3)">Ver detalles</button>
+                </div>
+            </div>
+            <div class="card">
+                <img src="img/propiedad4.jpeg" alt="Villa Privada">
+                <div class="card-info">
+                    <h3>Villa Privada</h3>
+                    <p class="precio">S/.1.350.000</p>
+                    <p class="desc">Exclusiva residencia minimalista con terraza de descanso y privacidad total.</p>
+                    <button type="button" class="btn-detalles" onclick="abrirModal(4)">Ver detalles</button>
+                </div>
+            </div>
+            <div class="card">
+                <img src="img/propiedad5.jpeg" alt="Villa Vista Infinita">
+                <div class="card-info">
+                    <h3>Villa Vista Infinita</h3>
+                    <p class="precio">S/. 920.000</p>
+                    <p class="desc">Diseño contemporáneo con piscina infinita de doble nivel y terrazas abiertas.</p>
+                    <button type="button" class="btn-detalles" onclick="abrirModal(5)">Ver detalles</button>
+                </div>
+            </div>
+            <div class="card">
+                <img src="img/propiedad6.jpeg" alt="Villa Mirador del Valle">
+                <div class="card-info">
+                    <h3>Villa Mirador del Valle</h3>
+                    <p class="precio">S/. 840.000</p>
+                    <p class="desc">Estilo mediterráneo con piscina en desnivel, jacuzzi y vistas a las montañas.</p>
+                    <button type="button" class="btn-detalles" onclick="abrirModal(6)">Ver detalles</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="cta-pagina">
+            <a href="contacto.html" class="boton">Solicitar Información</a>
+        </div>
+    </section>
+
+    <footer>
+        <p>© King JNeiser 07. Todos los derechos reservados.</p>
+    </footer>
+
+    <div id="modal-propiedad" class="modal">
+        <div class="modal-contenido">
+            <span class="cerrar-modal" onclick="cerrarModal()">&times;</span>
+            <h2 id="modal-titulo">Título</h2>
+            <p id="modal-precio" class="precio">Precio</p>
+            <p id="modal-descripcion" class="modal-desc">Descripción</p>
+            <div id="modal-fotos" class="modal-galeria"></div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
